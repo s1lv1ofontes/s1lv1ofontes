@@ -1,1 +1,1 @@
-Builder em Engenharia de Software, Técnico Multimídia, Blogger | Cybersecurity.
+Builder em Engenharia de Software | Técnico Multimídia, Blogger | Cybersecurity
